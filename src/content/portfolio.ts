@@ -121,16 +121,16 @@ export const experienceItems: ExperienceItem[] = [
 			"Built and maintained full-stack features for an intelligent recruitment platform.",
 		stack: ["Next.js", "TypeScript", "Azure", "PostgreSQL"],
 	},
-	{
-		company: "Hone",
-		companyKey: "hone",
-		role: "Frontend Engineer",
-		start: "Aug 2025",
-		end: "Sep 2025",
-		description:
-			"Built and maintained the frontend of Web and Desktop apps, focusing on clean UI and scalable component architecture.",
-		stack: ["React", "Tailwind", "ShadcnUI", "TypeScript"],
-	},
+	// {
+	// 	company: "Hone",
+	// 	companyKey: "hone",
+	// 	role: "Frontend Engineer",
+	// 	start: "Aug 2025",
+	// 	end: "Sep 2025",
+	// 	description:
+	// 		"Built and maintained the frontend of Web and Desktop apps, focusing on clean UI and scalable component architecture.",
+	// 	stack: ["React", "Tailwind", "ShadcnUI", "TypeScript"],
+	// },
 	{
 		company: "Hello World Communications",
 		companyKey: "hello_world",

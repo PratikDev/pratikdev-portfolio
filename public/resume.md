@@ -41,14 +41,6 @@ Software Engineer with 5+ years of experience building AI features, third-party 
 
 - |  |  |
   |:---|---:|
-  | **[<u>Hone</u>](https://hone.gg/)** $`|`$ *Frontend Engineer* | *Aug 2025 – Sep 2025* |
-
-  -  Implemented a **Smart Scaling system** that automatically adapts the desktop app to smaller screens, improved code splitting and lazy loading to cut initial load weight, and fixed a keyboard focus-visibility issue.
-
-  -  **Tech:** *React, TypeScript, Electron, Tailwind, shadcn/ui, Claude Code*
-
-- |  |  |
-  |:---|---:|
   | **[<u>Hello World Communications</u>](https://software.helloworldbd.com/)** $`|`$ *Full-Stack Engineer* | *Sep 2024 – Jul 2025* |
 
   -  **Led the development flow end to end** across multiple concurrent projects and made key architectural decisions; reduced client closing time by **roughly 50%** through better scoping, and mentored a junior developer across multiple client projects.
