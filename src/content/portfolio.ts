@@ -108,7 +108,7 @@ export const experienceItems: ExperienceItem[] = [
 		start: "Mar 2026",
 		end: "Aug 2026",
 		description:
-			"Working on AI-powered features, helping build and scale web applications across the product lifecycle.",
+			"Worked on AI-powered features, helping build and scale web applications across the product lifecycle.",
 		stack: ["React", "TypeScript", "Mastra AI", "Convex", "Vercel AI SDK"],
 	},
 	{
@@ -119,7 +119,7 @@ export const experienceItems: ExperienceItem[] = [
 		end: "Feb 2026",
 		description:
 			"Built and maintained full-stack features for an intelligent recruitment platform.",
-		stack: ["Next.js", "TypeScript", "Azure", "PostgreSQL"],
+		stack: ["Next.js", "TypeScript", "Azure", "MySQL"],
 	},
 	// {
 	// 	company: "Hone",
@@ -186,7 +186,7 @@ export const projects: ProjectItem[] = [
 		source: "https://github.com/PratikDev/url-shortener-api"
 	},
 	{
-		name: "DocTract",
+		name: "DocTrac",
 		slug: "doctrac",
 		description:
 			"A secure clinic admin portal to manage doctors and patients, with authentication, search and filtering, pagination, and a live analytics dashboard.",
@@ -199,7 +199,7 @@ export const projects: ProjectItem[] = [
 		name: "Result Lookup",
 		slug: "result-lookup",
 		description:
-			"An exam result API built to serve 2 million users on a single instance with zero errors.",
+			"An exam result API built to serve 2 million results on a single instance with zero errors.",
 		stack: ["Go", "PostgreSQL", "Redis", "pgx/v5", "Docker"],
 		status: "shipped",
 		type: "backend",
